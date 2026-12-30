@@ -20,6 +20,20 @@ Poi scegli dove guardarli. Metti in pausa sulla TV e riprendi dal telefono, **ne
 > [!NOTE]
 > **La prima versione è in arrivo.** Questa pagina è pronta, i file da scaricare compariranno presto in Releases. Sarà una beta: funziona, ma può avere difetti, e quelli conosciuti saranno scritti nelle note.
 
+<p align="center">
+  <img src="guide/foto/home.jpg" alt="La Home di CineFresh sul PC, con i titoli da riprendere" width="840">
+</p>
+
+<p align="center">
+  <img src="guide/foto/film.jpg" alt="La libreria dei film" width="415">
+  <img src="guide/foto/serie.jpg" alt="La scheda di una serie, con le stagioni e gli episodi" width="415">
+</p>
+
+<p align="center">
+  <img src="guide/foto/telefono.png" alt="CineFresh sul telefono" width="480"><br>
+  <sub>Titoli e locandine delle immagini sono inventati.</sub>
+</p>
+
 ## Cosa fa
 
 - **Libreria:** locandine, trame, stagioni, episodi che hai e che ti mancano, saghe e titoli collegati.
