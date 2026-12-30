@@ -71,7 +71,7 @@ CineFresh è gratis e resta gratis: non c'è niente di bloccato. Se ti è utile,
 
 ## Licenze e crediti
 
-I pacchetti si possono scaricare e usare gratuitamente. I componenti di altri autori hanno le loro licenze, installate insieme al programma in `LICENZE_TERZE_PARTI.txt`. I video sono letti e convertiti con [FFmpeg](https://ffmpeg.org), nella versione del progetto Jellyfin (GPL v3).
+I pacchetti si possono scaricare e usare gratuitamente. I componenti di altri autori hanno le loro licenze, installate insieme al programma in `LICENZE_TERZE_PARTI.txt`. I video sono letti e convertiti con [FFmpeg](https://ffmpeg.org) (GPL v3).
 
 This product uses the TMDB API but is not endorsed or certified by TMDB. I dati delle serie arrivano anche da [TVmaze](https://www.tvmaze.com) (CC BY-SA).
 
