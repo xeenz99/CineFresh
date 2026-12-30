@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://github.com/xeenz99/CineFresh/releases"><b>Scarica</b></a> ·
   <a href="#installazione"><b>Installazione</b></a> ·
-  <a href="https://github.com/xeenz99/CineFresh/issues"><b>Segnala un problema</b></a>
+  <a href="https://github.com/xeenz99/CineFresh/issues"><b>Segnala un problema</b></a> ·
+  <a href="https://ko-fi.com/cinefresh"><b>Offrimi un caffè</b></a>
 </p>
 
 ## Comincia sulla TV, finisci sul telefono
@@ -66,7 +67,9 @@ Apri una [segnalazione](https://github.com/xeenz99/CineFresh/issues/new/choose) 
 
 ## Offrimi un caffè
 
-CineFresh è gratis e resta gratis: non c'è niente di bloccato. Se ti è utile, presto da qui potrai offrirmi un caffè.
+CineFresh è gratis e resta gratis: non c'è niente di bloccato. Se ti è utile, puoi offrirmi un caffè. È una donazione libera e non dà funzioni in più.
+
+<a href="https://ko-fi.com/cinefresh"><img src="immagini/caffe.png" alt="Offrimi un caffè su Ko-fi" width="260"></a>
 
 ## Licenze e crediti
 
