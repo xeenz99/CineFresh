@@ -1,0 +1,29 @@
+name: Segnala un problema
+description: Qualcosa non funziona come dovrebbe
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: "Questa pagina è pubblica: non scrivere PIN, chiavi, indirizzi o altri dati personali."
+  - type: dropdown
+    id: dispositivo
+    attributes:
+      label: Dove succede?
+      multiple: true
+      options: ["PC", "Android", "iPhone", "TV Samsung"]
+    validations:
+      required: true
+  - type: input
+    id: versione
+    attributes:
+      label: Versione
+      placeholder: "2.0.0-beta.1"
+    validations:
+      required: true
+  - type: textarea
+    id: racconto
+    attributes:
+      label: Cosa è successo?
+      description: "Cosa stavi facendo, cosa ti aspettavi e cosa è successo invece."
+    validations:
+      required: true
