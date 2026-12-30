@@ -18,7 +18,7 @@ Poi scegli dove guardarli. Metti in pausa sulla TV e riprendi dal telefono, **ne
 **Niente abbonamenti, pubblicità o account.** Tuoi i film, tuoi i dati: tutto resta sul tuo PC.
 
 > [!NOTE]
-> **La prima versione è in arrivo.** Questa pagina è pronta, i file da scaricare compariranno presto in Releases. Sarà una beta: funziona, ma può avere difetti, e quelli conosciuti saranno scritti nelle note.
+> **CineFresh è in beta:** funziona, ma può avere difetti. Quelli conosciuti sono scritti nelle note di ogni versione.
 
 <p align="center">
   <img src="guide/foto/home.jpg" alt="La Home di CineFresh sul PC, con i titoli da riprendere" width="840">
