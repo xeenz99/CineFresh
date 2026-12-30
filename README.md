@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="immagini/testata.png" alt="CineFresh: film, serie TV e anime del tuo PC, su tutti gli schermi di casa" width="840">
+  <img src=".github/immagini/testata.png" alt="CineFresh: film, serie TV e anime del tuo PC, su tutti gli schermi di casa" width="840">
 </p>
 
 <p align="center">
@@ -69,7 +69,7 @@ Apri una [segnalazione](https://github.com/xeenz99/CineFresh/issues/new/choose) 
 
 CineFresh è gratis e resta gratis: non c'è niente di bloccato. Se ti è utile, puoi offrirmi un caffè. È una donazione libera e non dà funzioni in più.
 
-<a href="https://ko-fi.com/cinefresh"><img src="immagini/caffe.png" alt="Offrimi un caffè su Ko-fi" width="260"></a>
+<a href="https://ko-fi.com/cinefresh"><img src=".github/immagini/caffe.png" alt="Offrimi un caffè su Ko-fi" width="260"></a>
 
 ## Licenze e crediti
 
