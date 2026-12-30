@@ -21,7 +21,7 @@ Samsung accetta app fuori dal suo negozio solo se firmate per una TV precisa, co
 1. Trova l'indirizzo della TV: **Impostazioni › Connessione › Rete › Stato della rete › Impostazioni IP**.
 2. In Tizen Studio apri **Tools › Device Manager**, aggiungi la TV con il suo indirizzo e la porta `26101`, e collegala.
 3. Apri **Tools › Certificate Manager**, premi **+**, scegli **Samsung** e poi **TV**.
-4. Chiama il profilo `MyCinema`: è il nome che il programma cerca, rimasto dal vecchio nome.
+4. Chiama il profilo `CineFresh`.
 5. Crea i due certificati accedendo con il tuo account Samsung.
 
 Conserva una copia dei certificati e della password: con un certificato diverso la TV non accetta gli aggiornamenti.

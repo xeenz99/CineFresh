@@ -53,8 +53,6 @@ I file sono tutti nella pagina [Releases](https://github.com/xeenz99/CineFresh/r
 
 Il programma controlla questa pagina e propone la versione nuova: si installa solo dopo la tua conferma. Dal PC si aggiornano anche le app per Android e per la TV Samsung. Quella per iPhone si installa a mano sopra la vecchia.
 
-**Usavi MyCinema?** CineFresh è lo stesso programma con un nome nuovo. Libreria, profili, visti e dispositivi collegati restano come sono.
-
 ## I tuoi dati
 
 - Libreria, profili e visti stanno sul tuo PC. Non esiste un server di CineFresh.

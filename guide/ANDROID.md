@@ -7,6 +7,3 @@
 3. Apri CineFresh e collegati al PC con l'indirizzo e il PIN che vedi sul PC in **Impostazioni › Telefono e TV**.
 
 Le versioni successive arrivano dal PC: il telefono chiede solo la conferma.
-
-## Se arrivi da MyCinema
-Installa sopra, senza togliere l'app vecchia: restano il collegamento e i video scaricati.

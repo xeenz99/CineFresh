@@ -9,6 +9,3 @@
 
 ## Telefoni e TV
 Accendi l'uso dagli altri dispositivi in **Impostazioni › Telefono e TV**: lì trovi l'indirizzo e il PIN. PC, telefoni e TV devono stare nella stessa rete di casa.
-
-## Se arrivi da MyCinema
-Installa CineFresh sopra, senza disinstallare niente. Prima conviene fare un backup da **Backup e aggiornamenti**.
